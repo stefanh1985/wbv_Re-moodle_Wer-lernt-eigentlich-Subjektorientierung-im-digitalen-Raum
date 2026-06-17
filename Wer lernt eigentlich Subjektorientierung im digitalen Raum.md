@@ -55,7 +55,7 @@ Nach Abschluss dieses Kurses sind Sie in der Lage:
 ## ⏱️ Zeitplanung
 
 ```ascii
-Modul 0: Einstieg – Wer lernt eigentlich?            8 min
+Modul 0: Einstieg – Wer lernt eigentlich?             8 min
 Modul 1: Meine Lernbiografie im digitalen Raum       10 min
 Modul 2: Subjektive Voraussetzungen analysieren      12 min
 Modul 3: Eine bestehende Aktivität kritisch lesen    10 min
@@ -95,7 +95,6 @@ Der Begriff der **Subjektorientierung** stammt aus verschiedenen wissenschaftlic
 > Denken Sie an eine digitale Lernaktivität, die Sie kürzlich erstellt oder genutzt haben (Moodle-Aufgabe, H5P-Übung, Lernvideo).
 > Für wen haben Sie diese Aktivität im Kopf gestaltet – für eine konkrete Lerngruppe oder für „die Lernenden" im Allgemeinen?
 
-@input.area
 
 ---
 
@@ -116,7 +115,6 @@ Bevor Sie subjektorientiert über *andere* Lernende nachdenken können, hilft ei
 > - Welche Hürde gab es?
 > - Was hätte Ihnen geholfen, diese Hürde zu überwinden?
 
-@input.area
 
 ---
 
@@ -142,7 +140,6 @@ Ein in der Forschung dokumentiertes Beispiel (Grotlüschen, 2005) zeigt das eind
 > Erinnern Sie sich an eine Moodle-Aktivität, ein H5P-Element oder ein anderes digitales Tool aus Ihrem Unterricht, bei dem Sie davon ausgegangen sind, dass die Bedienung „selbsterklärend" sei.
 > War das für alle Lernenden wirklich so? Woran könnten Sie das im Nachhinein erkennen?
 
-@input.area
 
 ---
 
@@ -183,7 +180,6 @@ Die Methode der **Persona-Entwicklung** stammt ursprünglich aus dem Nutzer\*inn
 > - **Eine besondere Hürde, die diese Person beim digitalen Lernen hat:**
 > - **Eine Stärke oder Ressource, die diese Person mitbringt:**
 
-@input.area
 
 ---
 
@@ -196,7 +192,6 @@ Eine gut entwickelte Persona ist kein Stereotyp, sondern ein **Werkzeug der Selb
 > Nehmen Sie Ihre eben entwickelte Persona und stellen Sie sich vor, diese Person würde Ihre letzte digitale Lernaktivität bearbeiten.
 > An welcher Stelle würde diese Person vermutlich ins Stocken kommen?
 
-@input.area
 
 ---
 
@@ -245,7 +240,6 @@ Lesen Sie die folgende, fiktive Moodle-Aufgabenstellung aufmerksam:
 > - 🟢 Welche impliziten Annahmen werden gemacht (z. B. über Vorwissen, technische Fähigkeiten, Zeitmanagement)?
 > - 🟠 Wo fehlt eine Erklärung, *wie* genau vorzugehen ist?
 
-@input.area
 
 ---
 
@@ -271,7 +265,6 @@ Lesen Sie die folgende, fiktive Moodle-Aufgabenstellung aufmerksam:
 >
 > Falls ein direkter Austausch gerade nicht möglich ist, notieren Sie stellvertretend, welche andere Perspektive (z. B. eine fachfremde Kollegin, ein Referendar im ersten Ausbildungsjahr) wahrscheinlich andere Stellen markiert hätte und warum.
 
-@input.area
 
 ---
 
@@ -303,7 +296,6 @@ Sie haben in diesem Kurs drei Schritte durchlaufen: Sie haben Ihre eigene digita
 > 4. **Überarbeiteter Text:** Schreiben Sie die Aufgabenstellung so um, dass die identifizierten Barrieren abgebaut werden – ohne das fachliche Anspruchsniveau zu senken.
 > 5. **Begründung:** Erläutern Sie in 3–4 Sätzen, welche subjektorientierten Prinzipien Sie bei der Überarbeitung angewendet haben.
 
-@input.area
 
 ---
 
@@ -312,7 +304,6 @@ Sie haben in diesem Kurs drei Schritte durchlaufen: Sie haben Ihre eigene digita
 > Was nehmen Sie aus diesem Kurs für Ihre zukünftige Gestaltung digitaler Lernaktivitäten mit?
 > Welche der drei Annotationskategorien (unklare Begriffe, implizite Annahmen, fehlende Erklärung) werden Sie sich künftig am bewusstesten ansehen?
 
-@input.area
 
 ---
 
