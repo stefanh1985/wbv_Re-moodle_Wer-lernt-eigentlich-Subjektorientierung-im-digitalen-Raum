@@ -1,6 +1,5 @@
 <!--
-author: Stefan Kern / Pädagogika Fachschule für Sozialpädagogik
-email:
+author: Stefan Hierholzer
 version: 1.0
 language: de
 narrator: German Female
@@ -18,9 +17,6 @@ link: https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600&
 # Wer lernt eigentlich? Subjektorientierung im digitalen Raum
 
 > **Ein Selbstlernkurs für Lehrkräfte und Lehramtsstudierende**
->
-> *Dieser Kurs ist Teil des Buchprojekts „Digitalisierte Erzieher\_innenausbildung" und vertieft den Gedanken: „Unterricht organisiert Lerngelegenheiten." – aber wer nutzt diese Gelegenheiten, und wie?*
-
 ---
 
 ## 📋 Kursübersicht
@@ -72,7 +68,7 @@ Gesamt:                                       ca. 45 Minuten
 
 ## Modul 0: Einstieg – Wer lernt eigentlich?
 
-![Illustration Modul 0: Eine Szene im Flat-Design Comic-Stil. In der Bildmitte ein aufgeklapptes Laptop, auf dessen Bildschirm eine typische Moodle-Kursoberfläche mit Aufgabenkacheln zu sehen ist. Über dem Bildschirm schweben jedoch keine einheitlichen, sondern fünf unterschiedlich aussehende kleine Figuren-Silhouetten – verschieden in Größe, Haltung und mit unterschiedlichen Gedankenblasen über dem Kopf (ein Fragezeichen, ein Herz, ein Uhren-Symbol, ein durchgestrichenes Buch, ein Glühbirnen-Symbol). Sie alle blicken auf denselben Bildschirm, aber mit sichtbar unterschiedlichen Reaktionen. Stil A – Flat-Design Comic: Klare Konturlinien, flächige Farben (Blau, Türkis, Orange, Weiß), kein Schattenwurf. Querformat 16:9, hellgrauer Hintergrund. Bildunterschrift: „Eine Aufgabe – fünf völlig unterschiedliche Lernende."](modul0_subjektorientierung_flat.png "Modul 0 – Eine Lernaufgabe, viele Deutungen")
+![Illustration Modul 0: Eine Szene im Flat-Design Comic-Stil. In der Bildmitte ein aufgeklapptes Laptop, auf dessen Bildschirm eine typische Moodle-Kursoberfläche mit Aufgabenkacheln zu sehen ist. Über dem Bildschirm schweben jedoch keine einheitlichen, sondern fünf unterschiedlich aussehende kleine Figuren-Silhouetten – verschieden in Größe, Haltung und mit unterschiedlichen Gedankenblasen über dem Kopf (ein Fragezeichen, ein Herz, ein Uhren-Symbol, ein durchgestrichenes Buch, ein Glühbirnen-Symbol). Sie alle blicken auf denselben Bildschirm, aber mit sichtbar unterschiedlichen Reaktionen. Stil A – Flat-Design Comic: Klare Konturlinien, flächige Farben (Blau, Türkis, Orange, Weiß), kein Schattenwurf. Querformat 16:9, hellgrauer Hintergrund. Bildunterschrift: „Eine Aufgabe – fünf völlig unterschiedliche Lernende."](Modul0.png "Modul 0 – Eine Lernaufgabe, viele Deutungen")
 
 ### Eine Ausgangsbeobachtung
 
@@ -105,7 +101,7 @@ Der Begriff der **Subjektorientierung** stammt aus verschiedenen wissenschaftlic
 
 ## Modul 1: Meine Lernbiografie im digitalen Raum
 
-![Illustration Modul 1: Eine warmherzige Szene im Comic-Stil. Eine Person (divers, Lehrkraft, ca. 35 Jahre) sitzt mit einem Laptop auf dem Schoß in einem gemütlichen Sessel. Aus dem Laptop-Bildschirm steigt eine sichtbare Erinnerungs-Gedankenblase auf, die ein älteres Computerbild zeigt – eine frühere, eigene Lernerfahrung mit einem klobigen alten PC und einem grünen Bildschirm. Daneben kleine Symbole: ein Diskettensymbol, ein Frustrationssymbol (Ausrufezeichen), ein Aha-Symbol (Glühbirne). Die Person lächelt nachdenklich beim Erinnern. Stil B – Warmherzig-pädagogisch: Warme Farben (Orangetöne, Hellgrün, Cremeweiß), weiche Konturen, nostalgisch-freundliche Atmosphäre. Querformat 16:9. Bildunterschrift: „Auch ich war einmal die Person, die vor einer digitalen Lernaufgabe ratlos saß."](modul1_subjektorientierung_warm.png "Modul 1 – Die eigene digitale Lernbiografie")
+![Illustration Modul 1: Eine warmherzige Szene im Comic-Stil. Eine Person (divers, Lehrkraft, ca. 35 Jahre) sitzt mit einem Laptop auf dem Schoß in einem gemütlichen Sessel. Aus dem Laptop-Bildschirm steigt eine sichtbare Erinnerungs-Gedankenblase auf, die ein älteres Computerbild zeigt – eine frühere, eigene Lernerfahrung mit einem klobigen alten PC und einem grünen Bildschirm. Daneben kleine Symbole: ein Diskettensymbol, ein Frustrationssymbol (Ausrufezeichen), ein Aha-Symbol (Glühbirne). Die Person lächelt nachdenklich beim Erinnern. Stil B – Warmherzig-pädagogisch: Warme Farben (Orangetöne, Hellgrün, Cremeweiß), weiche Konturen, nostalgisch-freundliche Atmosphäre. Querformat 16:9. Bildunterschrift: „Auch ich war einmal die Person, die vor einer digitalen Lernaufgabe ratlos saß."](Modul1.png "Modul 1 – Die eigene digitale Lernbiografie")
 
 ### 1.1 Warum die eigene Erfahrung der Ausgangspunkt ist
 
@@ -152,7 +148,7 @@ Ein in der Forschung dokumentiertes Beispiel (Grotlüschen, 2005) zeigt das eind
 
 ## Modul 2: Subjektive Voraussetzungen analysieren
 
-![Illustration Modul 2: Eine analytische Szene im Flat-Design Comic-Stil. In der Bildmitte ein großes, aufgeschlagenes Notizbuch mit der Überschrift „Lernenden-Persona". Um das Notizbuch herum schweben verschiedene Symbol-Kacheln, die Kategorien darstellen: ein Uhr-Symbol (Zeitbudget), ein WLAN-Symbol (technischer Zugang), ein Buch-Symbol (Vorwissen), ein Herz-Symbol (Motivation), ein Sprechblasen-Symbol (Sprache). Eine Hand zeichnet gerade mit einem Stift eine Verbindungslinie zwischen den Kacheln und einer kleinen, noch unfertigen Strichfigur in der Mitte des Notizbuchs. Stil A – Flat-Design Comic: Klare Linien, flächige Farben (Violett, Gelb, Türkis, Weiß), kein Schattenwurf. Querformat 16:9, weißer Hintergrund. Bildunterschrift: „Aus einzelnen Voraussetzungen entsteht eine Person."](modul2_subjektorientierung_flat.png "Modul 2 – Subjektive Voraussetzungen systematisch erfassen")
+![Illustration Modul 2: Eine analytische Szene im Flat-Design Comic-Stil. In der Bildmitte ein großes, aufgeschlagenes Notizbuch mit der Überschrift „Lernenden-Persona". Um das Notizbuch herum schweben verschiedene Symbol-Kacheln, die Kategorien darstellen: ein Uhr-Symbol (Zeitbudget), ein WLAN-Symbol (technischer Zugang), ein Buch-Symbol (Vorwissen), ein Herz-Symbol (Motivation), ein Sprechblasen-Symbol (Sprache). Eine Hand zeichnet gerade mit einem Stift eine Verbindungslinie zwischen den Kacheln und einer kleinen, noch unfertigen Strichfigur in der Mitte des Notizbuchs. Stil A – Flat-Design Comic: Klare Linien, flächige Farben (Violett, Gelb, Türkis, Weiß), kein Schattenwurf. Querformat 16:9, weißer Hintergrund. Bildunterschrift: „Aus einzelnen Voraussetzungen entsteht eine Person."](Modul2.png "Modul 2 – Subjektive Voraussetzungen systematisch erfassen")
 
 ### 2.1 Was gehört zu den subjektiven Voraussetzungen?
 
@@ -219,7 +215,7 @@ Eine gut entwickelte Persona ist kein Stereotyp, sondern ein **Werkzeug der Selb
 
 ## Modul 3: Eine bestehende Aktivität kritisch lesen
 
-![Illustration Modul 3: Eine Szene im warmherzigen Comic-Stil, die das Konzept der Textannotation zeigt. Auf einem großen, schwebenden Bildschirm ist eine Moodle-Aufgabenstellung in Textform zu sehen. Verschiedene Wörter und Satzteile sind mit bunten Markierungen hervorgehoben – gelb für „unklare Begriffe", grün für „implizite Annahmen", orange für „fehlende Erklärung". Zwei Personen (divers, Lehrkräfte) stehen davor, eine hält einen Stift und zeigt auf eine markierte Stelle, die andere nickt zustimmend. Stil B – Warmherzig-pädagogisch: Warme Farben (Senfgelb, Grün, Orange, Cremeweiß), weiche Konturen, kollegiale Arbeitsatmosphäre. Querformat 16:9. Bildunterschrift: „Jede Aufgabenstellung verrät, wen sie sich als Lernende vorstellt."](modul3_subjektorientierung_warm.png "Modul 3 – Textannotation einer bestehenden Lernaktivität")
+![Illustration Modul 3: Eine Szene im warmherzigen Comic-Stil, die das Konzept der Textannotation zeigt. Auf einem großen, schwebenden Bildschirm ist eine Moodle-Aufgabenstellung in Textform zu sehen. Verschiedene Wörter und Satzteile sind mit bunten Markierungen hervorgehoben – gelb für „unklare Begriffe", grün für „implizite Annahmen", orange für „fehlende Erklärung". Zwei Personen (divers, Lehrkräfte) stehen davor, eine hält einen Stift und zeigt auf eine markierte Stelle, die andere nickt zustimmend. Stil B – Warmherzig-pädagogisch: Warme Farben (Senfgelb, Grün, Orange, Cremeweiß), weiche Konturen, kollegiale Arbeitsatmosphäre. Querformat 16:9. Bildunterschrift: „Jede Aufgabenstellung verrät, wen sie sich als Lernende vorstellt."](Modul3.png "Modul 3 – Textannotation einer bestehenden Lernaktivität")
 
 ### 3.1 Die Methode: Textannotation
 
@@ -287,7 +283,7 @@ Lesen Sie die folgende, fiktive Moodle-Aufgabenstellung aufmerksam:
 
 ## Abschluss: Eine Moodle-Aktivität subjektorientiert überarbeiten
 
-![Illustration Abschluss: Eine zufriedene, abschließende Szene im Flat-Design Comic-Stil. Eine Lehrkraft (divers, ca. 35 Jahre) sitzt vor einem Laptop und bearbeitet sichtbar eine Moodle-Aufgabenstellung – auf dem Bildschirm sieht man eine „Vorher"-Version (grau, mit den drei Annotations-Farben markiert) und direkt daneben eine „Nachher"-Version (bunt, mit kleinen Hilfesymbolen und Erklärungen ergänzt). Zwischen beiden Versionen ein Pfeil mit der Aufschrift „subjektorientiert überarbeitet". Die Person lächelt zufrieden. Stil A – Flat-Design Comic: Klare Linien, flächige Farben (Grün als Hauptfarbe für „fertig", Blau, Weiß), kein Schattenwurf. Querformat 16:9, heller Hintergrund. Bildunterschrift: „Von der Lerngelegenheit zur tatsächlich nutzbaren Lerngelegenheit."](abschluss_subjektorientierung_flat.png "Abschluss – Die Aktivität subjektorientiert umgestalten")
+![Illustration Abschluss: Eine zufriedene, abschließende Szene im Flat-Design Comic-Stil. Eine Lehrkraft (divers, ca. 35 Jahre) sitzt vor einem Laptop und bearbeitet sichtbar eine Moodle-Aufgabenstellung – auf dem Bildschirm sieht man eine „Vorher"-Version (grau, mit den drei Annotations-Farben markiert) und direkt daneben eine „Nachher"-Version (bunt, mit kleinen Hilfesymbolen und Erklärungen ergänzt). Zwischen beiden Versionen ein Pfeil mit der Aufschrift „subjektorientiert überarbeitet". Die Person lächelt zufrieden. Stil A – Flat-Design Comic: Klare Linien, flächige Farben (Grün als Hauptfarbe für „fertig", Blau, Weiß), kein Schattenwurf. Querformat 16:9, heller Hintergrund. Bildunterschrift: „Von der Lerngelegenheit zur tatsächlich nutzbaren Lerngelegenheit."](Abschluss.png "Abschluss – Die Aktivität subjektorientiert umgestalten")
 
 ### Von der Analyse zur Gestaltung
 
@@ -341,9 +337,3 @@ Subjektorientierte Didaktik – Universität Wien. (2024). *Subjektorientierung 
 Wikipedia. (2021). *Subjektorientierung*. https://de.wikipedia.org/wiki/Subjektorientierung
 
 ---
-
-> **Hinweis zu diesem Kurs:**
->
-> Dieser Selbstlernkurs wurde als ergänzendes Materialangebot zum Buchprojekt „Digitalisierte Erzieher\_innenausbildung" (Kern 2025) entwickelt. Die Schreib- und Analyseaufgaben dienen der didaktischen Reflexion und Weiterentwicklung der eigenen Praxis; es gibt keine „richtigen" Lösungen im Sinne eines Wissensquiz. Texteingaben werden lokal im Browser verarbeitet und nicht automatisch gespeichert – wer die eigene Persona oder die überarbeitete Aufgabenstellung weiterverwenden möchte, sollte diese separat sichern, etwa direkt im eigenen Moodle-Kurs.
->
-> **Lizenz:** CC BY-SA 4.0 – Namensnennung, Weitergabe unter gleichen Bedingungen
